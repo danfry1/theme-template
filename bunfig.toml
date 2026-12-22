@@ -1,4 +1,5 @@
 [install]
 exact = true
 ignoreScripts = true
-minimumReleaseAge = 259200
+# Seven days, in seconds: a compromised release is usually pulled within a week.
+minimumReleaseAge = 604800
